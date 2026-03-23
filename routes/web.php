@@ -8,10 +8,11 @@ use App\Http\Controllers\web\ProductoController;
 use App\Http\Controllers\web\GratitudMsController;
 use App\Http\Controllers\web\BlogController;
 use App\Http\Controllers\web\ContactenosController;
+use App\Http\Controllers\Panel\VentaController;
 
 /*
 |--------------------------------------------------------------------------
-| Rutas específicas primero
+| Rutas web
 |--------------------------------------------------------------------------
 */
 
@@ -87,6 +88,27 @@ Route::middleware(['auth'])->group(function () {
 });
 
 
+
+
+/*
+|--------------------------------------------------------------------------
+| admin protegido
+|--------------------------------------------------------------------------
+*/
+
+
+
+
+Route::middleware(['auth'])->prefix('panel')->name('panel.')->group(function () {
+    Route::get('/ventas', [VentaController::class, 'index'])->name('ventas.index');
+    Route::get('/ventas/lista', [VentaController::class, 'lista'])->name('ventas.lista');
+    Route::post('/ventas/{id}/actualizar-estado', [VentaController::class, 'actualizarEstado'])->name('ventas.actualizarEstado');
+    Route::delete('/ventas/{id}', [VentaController::class, 'eliminar'])->name('ventas.eliminar');
+    Route::get('/ventas/{id}/datos', [VentaController::class, 'datos'])->name('ventas.datos');
+
+    // Luego, cuando migremos impresionVenta.php, agregas esta:
+    Route::get('/ventas/{id}/imprimir', [VentaController::class, 'imprimir'])->name('ventas.imprimir');
+});
 
 /*
 |--------------------------------------------------------------------------
