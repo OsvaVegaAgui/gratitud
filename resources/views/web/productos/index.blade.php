@@ -4,7 +4,6 @@
 
 @section('content')
 
-<!-- breadcrumb area start -->
 <section class="breadcrumb__area include-bg pt-100 pb-50">
     <div class="container">
         <div class="row">
@@ -16,9 +15,9 @@
         </div>
     </div>
 </section>
-<!-- breadcrumb area end -->
 
-<!-- shop area start -->
+
+
 <section class="tp-shop-area pb-120">
     <div class="container">
         <div class="row">
@@ -81,7 +80,7 @@
                                         <div class="tp-product-item-2 mb-40">
                                             <div class="tp-product-thumb-2 p-relative z-index-1 fix w-img">
                                                 <a href="{{ $linkDetalle }}">
-                                                    <img src="{{ asset('admin/' . $row->ruta) }}" alt="">
+                                                    <img src="{{ asset($row->ruta) }}" alt="">
                                                 </a>
 
                                                 <div class="tp-product-action-2 tp-product-action-blackStyle">
@@ -157,7 +156,7 @@
                                             <div class="tp-product-list-item d-md-flex">
                                                 <div class="tp-product-list-thumb p-relative fix">
                                                     <a href="{{ $linkDetalle }}">
-                                                        <img style="height:310px" src="{{ asset('admin/' . $row->ruta) }}" alt="">
+                                                        <img style="height:310px" src="{{ asset($row->ruta) }}" alt="">
                                                     </a>
                                                 </div>
 
@@ -206,7 +205,7 @@
         </div>
     </div>
 </section>
-<!-- shop area end -->
+
 
 @endsection
 

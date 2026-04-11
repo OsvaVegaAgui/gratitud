@@ -11,11 +11,32 @@ class Producto extends Model
     public $timestamps = false;
 
     protected $fillable = [
-        'nombre',
-        'inventario',
-        'activo',
-        'precio',
-        'descuento',
-        'video',
+            'nombre',
+            'desc_corta',
+            'dec_larga',
+            'inventario',
+            'precio',
+            'descuento',
+            'activo',
+            'video',
+            'personalizable'
     ];
+
+ public function categorias()
+    {
+        return $this->belongsToMany(
+            CategoriaProducto::class,
+            'productos_categorias',
+            'id_producto',
+            'id_categoria'
+        );
+    }
+
+    public function fotoPrincipal()
+    {
+        return $this->hasOne(FotoProducto::class, 'id_producto', 'idProducto')
+            ->where('tipo', 1);
+    }
+
+
 }

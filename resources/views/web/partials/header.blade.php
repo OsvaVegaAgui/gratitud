@@ -1,4 +1,4 @@
-<!-- offcanvas area start -->
+
 <div class="offcanvas__area offcanvas__style-brown">
     <div class="offcanvas__wrapper">
         <div class="offcanvas__close">
@@ -28,17 +28,13 @@
     </div>
 </div>
 <div class="body-overlay"></div>
-<!-- offcanvas area end -->
 
-<!-- cart mini area start -->
 <div class="cartmini__area cartmini__style-brown tp-header-sticky has-dark-logo">
     <div class="cartmini__wrapper d-flex justify-content-between flex-column">
         @include('web.partials.cartmini')
     </div>
 </div>
-<!-- cart mini area end -->
 
-<!-- header area start -->
 <header>
     <div class="tp-header-area tp-header-style-primary tp-header-height">
 
@@ -110,4 +106,3 @@
         </div>
     </div>
 </header>
-<!-- header area end -->

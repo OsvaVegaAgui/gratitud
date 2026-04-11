@@ -11,7 +11,7 @@
 
     <link rel="shortcut icon" type="image/x-icon" href="{{ asset('web/assets/img/logo/favicon1.png') }}">
 
-    <!-- CSS here -->
+ 
     <link rel="stylesheet" href="{{ asset('web/assets/css/bootstrap.css') }}">
     <link rel="stylesheet" href="{{ asset('web/assets/css/animate.css') }}">
     <link rel="stylesheet" href="{{ asset('web/assets/css/swiper-bundle.css') }}">
@@ -26,7 +26,7 @@
 </head>
 
 <body>
-    <!-- back to top start -->
+    
     <div class="back-to-top-wrapper">
         <button id="back_to_top" type="button" class="back-to-top-btn">
             <svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -34,7 +34,7 @@
             </svg>
         </button>
     </div>
-    <!-- back to top end -->
+  
 
     @include('web.partials.header')
 
@@ -44,7 +44,7 @@
 
     @include('web.partials.footer')
 
-    <!-- JS here -->
+    
     <script src="{{ asset('web/assets/js/vendor/jquery.js') }}"></script>
     <script src="{{ asset('web/assets/js/vendor/waypoints.js') }}"></script>
     <script src="{{ asset('web/assets/js/bootstrap-bundle.js') }}"></script>
@@ -68,7 +68,7 @@
             fetch(url)
                 .then(r => r.text())
                 .then(html => {
-                    // En tu HTML original cargas dentro de .cartmini__wrapper
+                    // cargas dentro de .cartmini__wrapper
                     document.querySelector('.cartmini__wrapper').innerHTML = html;
                 });
         }

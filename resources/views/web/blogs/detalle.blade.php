@@ -13,7 +13,7 @@
     $urlCompartir = request()->fullUrl();
 @endphp
 
-<!-- blog details area start -->
+
 <section class="tp-postbox-details-area pb-120 pt-95">
    <div class="container">
       <div class="row">
@@ -138,6 +138,6 @@
       </div>
    </div>
 </section>
-<!-- blog details area end -->
+
 
 @endsection

@@ -14,7 +14,7 @@
                 <div class="cartmini__widget-item">
                     <div class="cartmini__thumb">
                         <a href="{{ route('productos', ['accion' => 'detalle', 'id' => $row->id]) }}?token={{ $row->token }}">
-                            <img src="{{ asset('admin/' . $row->ruta) }}" alt="">
+                            <img src="{{ asset( $row->ruta) }}" alt="">
                         </a>
                     </div>
                     <div class="cartmini__content">
@@ -28,7 +28,7 @@
                             <span class="cartmini__quantity">x{{ $row->cantidad }}</span>
                         </div>
                     </div>
-                               <!-- 🔴 BOTÓN ELIMINAR -->
+                           
                     <div class="cartmini__del">
                         <button class="cartmini__del-btn" onclick="eliminarCarrito({{ $row->id }})">
                             <svg width="10" height="10" viewBox="0 0 10 10" fill="none">

@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers\web;
 
+use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 
 class SubscriptionController extends Controller
 {
@@ -14,8 +16,7 @@ class SubscriptionController extends Controller
             return response()->json('Correo inválido', 422);
         }
 
-        // Aquí tú luego guardas en BD si quieres.
-        // Por ahora devolvemos ok como tu PHP:
+        
         return response()->json('ok');
     }
 }

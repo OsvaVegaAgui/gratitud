@@ -36,7 +36,7 @@
                                     <tr>
                                         <td class="tp-cart-img">
                                             <a href="{{ route('productos', ['accion' => 'detalle', 'id' => $row->id]) }}?token={{ $row->token }}">
-                                                <img src="{{ asset('admin/' . $row->ruta) }}" alt="">
+                                                 <img src="{{ asset( $row->ruta) }}" alt="">
                                             </a>
                                         </td>
 

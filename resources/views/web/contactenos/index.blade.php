@@ -4,7 +4,10 @@
 
 @section('content')
 
-<!-- breadcrumb area start -->
+
+
+
+
 <section class="breadcrumb__area include-bg text-center pt-95 pb-50">
    <div class="container">
       <div class="row">
@@ -16,9 +19,12 @@
       </div>
    </div>
 </section>
-<!-- breadcrumb area end -->
 
-<!-- contact area start -->
+
+
+
+
+
 <section class="tp-contact-area pb-100">
    <div class="container">
       <div class="tp-contact-inner">
@@ -174,9 +180,8 @@
       </div>
    </div>
 </section>
-<!-- map area end -->
 
-<!-- profile area start -->
+
 <section class="profile__area pb-120">
    <h3 class="breadcrumb__title" align="center">Preguntas Frecuentes</h3><br/>
    <div class="container">
@@ -319,6 +324,6 @@
       </div>
    </div>
 </section>
-<!-- profile area end -->
+
 
 @endsection

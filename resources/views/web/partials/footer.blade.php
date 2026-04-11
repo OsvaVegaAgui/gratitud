@@ -1,4 +1,4 @@
-<!-- footer area start -->
+
 <footer>
     <div class="tp-footer-area tp-footer-style-2 tp-footer-style-3 tp-footer-style-4" data-bg-color="#F5F5F5">
         <div class="tp-footer-top pt-95 pb-40">
@@ -124,4 +124,3 @@
 
     </div>
 </footer>
-<!-- footer area end -->

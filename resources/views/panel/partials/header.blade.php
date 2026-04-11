@@ -90,7 +90,11 @@
                                     Lista de ventas
                                 </a>
                         </li>
-                         <li><a href="#">Reporte de ventas</a></li>
+                         <li>
+                                <a href="{{ route('panel.ventas.reportes.index') }}">
+                                    Reporte de ventas
+                                </a>
+                        </li>
                     </ul>
                 </li>
 
@@ -102,23 +106,41 @@
                         <span>Productos</span>
                     </a>
                     <ul class="sub-menu" aria-expanded="false">
-                        <li><a href="#">Crear Productos</a></li>
-                        <li><a href="#">Lista de Productos</a></li>
+                    <li>
+                        <a href="{{ route('panel.productos.create') }}">
+                           Crear productos
+                         </a>
+                    </li>
+                     <li>
+                        <a href="{{ route('panel.productos.index') }}">
+                            Lista de productos
+                        </a>
+                    </li>
                     </ul>
                 </li>
 
                 <li class="menu-title">Administración de los Blogs</li>
 
-                <li>
+               <li>
                     <a href="javascript: void(0);" class="has-arrow waves-effect">
                         <i class="dripicons-blog"></i>
                         <span>Blogs</span>
                     </a>
+
                     <ul class="sub-menu" aria-expanded="false">
-                        <li><a href="#">Crear Blog</a></li>
-                        <li><a href="#">Lista de Blogs</a></li>
+
+                        <li>
+                            <a href="{{ route('panel.blogs.crear') }}">
+                                Crear Blog
+                            </a>
+                        </li>
+                        <li>
+                             <a href="{{ route('panel.blogs.lista') }}">
+                                Lista de Blogs</a>
+                        </li>
+
                     </ul>
-                </li>
+             </li>
 
             </ul>
         </div>

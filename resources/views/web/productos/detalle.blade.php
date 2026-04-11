@@ -46,7 +46,7 @@
                                      aria-labelledby="nav-{{ $x }}-tab"
                                      tabindex="0">
                                     <div class="tp-product-details-nav-main-thumb">
-                                        <img src="{{ asset('admin/' . $foto->ruta) }}" alt="">
+                                        <img src="{{ asset($foto->ruta) }}">
 
                                         @if($video != '' && $x===1)
                                             <div class="tp-product-details-thumb-video">
@@ -75,7 +75,7 @@
                                                 role="tab"
                                                 aria-controls="nav-{{ $x }}"
                                                 aria-selected="{{ $x===1 ? 'true' : 'false' }}">
-                                            <img src="{{ asset('admin/' . $foto->ruta) }}" alt="">
+                                               <img src="{{ asset($foto->ruta) }}">
 
                                             @if($video != '' && $x===1)
                                                 <span class="nav-video-btn">
@@ -208,7 +208,7 @@
                                 <div class="tp-product-item-3 tp-product-style-primary mb-50">
                                     <div class="tp-product-thumb-3 mb-15 fix p-relative z-index-1">
                                         <a href="{{ $linkRel }}">
-                                            <img src="{{ asset('admin/' . $row->ruta) }}" alt="">
+                                            <img src="{{ asset($row->ruta) }}" alt="">
                                         </a>
                                     </div>
                                     <div class="tp-product-content-3">
@@ -237,13 +237,12 @@
     width: 100%;
 }
 
-/* CONTENEDOR DE MINIATURAS */
+
 .tp-product-details-thumb-nav {
     margin-top: 15px;
     width: 100%;
 }
 
-/* FILA DE MINIATURAS */
 .tp-product-details-thumb-nav .nav-tabs {
     display: flex;
     flex-wrap: wrap;
@@ -252,9 +251,10 @@
     width: 100%;
 }
 
-/* CADA MINIATURA (4 por fila como plantilla) */
+
+
 .tp-product-details-thumb-nav .nav-tabs .nav-link {
-    flex: 0 0 calc(25% - 9px); /* 🔥 4 por fila exacto */
+    flex: 0 0 calc(25% - 9px); 
     max-width: calc(25% - 9px);
     padding: 0;
     border: none !important;
@@ -271,27 +271,26 @@
     border: 1px solid #ddd;
 }
 
-/* HOVER */
+
 .tp-product-details-thumb-nav .nav-tabs .nav-link:hover img {
     transform: scale(1.03);
     transition: 0.3s;
 }
 
-/* ACTIVO */
 .tp-product-details-thumb-nav .nav-tabs .nav-link.active img {
     border: 2px solid #000;
 }
 
-/* ELIMINAR DOBLE BORDE */
+
 .tp-product-details-thumb-nav .nav-tabs .nav-link::before,
 .tp-product-details-thumb-nav .nav-tabs .nav-link::after {
     display: none !important;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 768px) {
     .tp-product-details-thumb-nav .nav-tabs .nav-link {
-        flex: 0 0 calc(33.33% - 8px); /* 3 por fila */
+        flex: 0 0 calc(33.33% - 8px);
         max-width: calc(33.33% - 8px);
     }
 
@@ -301,7 +300,7 @@
 }
 <style>
 
-/* Quitar espacios internos que desalinean */
+
 .tp-product-details-thumb-wrapper {
     margin-top: 0 !important;
     padding-top: 0 !important;
@@ -312,18 +311,18 @@
     padding-top: 0 !important;
 }
 
-/* Asegurar que ambas columnas inicien igual */
+
 .tp-product-details-top .row {
     align-items: flex-start;
 }
 
-/* Quitar espacios ocultos del tab */
+
 .tp-product-details-thumb-wrapper .tab-content {
     margin-top: 0 !important;
     padding-top: 0 !important;
 }
 
-/* 🔥 ESTE ES CLAVE */
+
 .tp-product-details-nav-main-thumb img {
     display: block;
 }

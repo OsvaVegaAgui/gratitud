@@ -4,7 +4,7 @@
 
 @section('content') 
 
-<!-- section title area start -->
+
 <section class="tp-section-title-area pt-95 pb-80">
    <div class="container">
       <div class="row">
@@ -16,9 +16,7 @@
       </div>
    </div>
 </section>
-<!-- section title area end -->
 
-<!-- blog grid area start -->
 <section class="tp-blog-grid-area pb-120">
    <div class="container">
       <div class="row">
@@ -201,6 +199,6 @@
       </div>
    </div>
 </section>
-<!-- blog grid area end -->
+
 
 @endsection

@@ -4,7 +4,7 @@
 
 @section('content')
 
-<!-- about area start -->
+
 <section class="tp-about-area pt-125 pb-180">
    <div class="container">
       <div class="row">
@@ -34,9 +34,7 @@
       </div>
    </div>
 </section>
-<!-- about area end -->
 
-<!-- collection area start -->
 <section class="tp-collection-area">
    <div class="container-fluid">
       <div class="tp-collection-inner-4 pl-100 pr-100">
@@ -65,9 +63,9 @@
       </div>
    </div>
 </section>
-<!-- collection area end -->
 
-<!-- trending area start -->
+
+
 <section class="tp-trending-area pt-140 pb-150">
    <div class="container">
       <div class="row justify-content-center">
@@ -184,6 +182,6 @@
       </div>
    </div>
 </section>
-<!-- instagram area end -->
+
 
 @endsection

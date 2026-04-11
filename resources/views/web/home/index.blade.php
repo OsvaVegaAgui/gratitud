@@ -42,7 +42,7 @@
 
 @section('content')
 
-<!-- slider area start -->
+
 <section class="tp-slider-area p-relative z-index-1 fix">
    <div class="slider-container-chat">
       <div class="slider-chat">
@@ -55,9 +55,7 @@
       </div>
    </div>
 </section>
-<!-- slider area end -->
 
-<!-- feature area start -->
 <section class="tp-feature-area tp-feature-border-3 tp-feature-style-2 pb-40 pt-45">
    <div class="container">
       <div class="row">
@@ -95,9 +93,7 @@
       </div>
    </div>
 </section>
-<!-- feature area end -->
 
-<!-- product area start -->
 <section class="tp-product-area pt-115 pb-80">
    <div class="container">
       <div class="row align-items-end">
@@ -122,7 +118,7 @@
                   <div class="tp-product-item-4 p-relative mb-40">
                      <div class="tp-product-thumb-4 w-img fix">
                         <a href="{{ $linkDetalleProducto }}">
-                           <img src="{{ asset('admin/' . $row->ruta) }}" alt="">
+                         <img src="{{ asset($row->ruta) }}" alt="">
                         </a>
 
                         <div class="tp-product-action-3 tp-product-action-4 has-shadow tp-product-action-blackStyle tp-product-action-brownStyle">
@@ -191,9 +187,7 @@
       </div>
    </div>
 </section>
-<!-- product area end -->
 
-<!-- category/blog area start -->
 <section class="tp-category-area pt-40 pb-40 tp-category-plr-85" data-bg-color="#EAE4DE">
    <div class="container-fluid">
       <div class="row">
@@ -241,9 +235,7 @@
       </div>
    </div>
 </section>
-<!-- category/blog area end -->
 
-<!-- about area start -->
 <section class="tp-about-area pt-125 pb-180">
    <div class="container">
       <div class="row">
@@ -284,9 +276,7 @@
       </div>
    </div>
 </section>
-<!-- about area end -->
 
-<!-- testimonial area start -->
 <section class="tp-testimonial-area grey-bg-7 pt-130 pb-135" data-bg-color="#EAE4DE">
    <div class="container">
       <div class="row justify-content-center">
@@ -337,7 +327,7 @@
 
                <div class="tp-testimonial-arrow d-none d-md-block">
     
-    <!-- Flecha izquierda -->
+   
     <button class="tp-testimonial-slider-button-prev">
         <svg width="17" height="14" viewBox="0 0 17 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M1.061 6.99959L16 6.99959" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -345,7 +335,7 @@
         </svg>
     </button>
 
-    <!-- Flecha derecha -->
+  
     <button class="tp-testimonial-slider-button-next">
         <svg width="17" height="14" viewBox="0 0 17 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M15.939 6.99959L1 6.99959" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -361,7 +351,7 @@
       </div>
    </div>
 </section>
-<!-- testimonial area end -->
+
 
 @endsection
 
